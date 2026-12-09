@@ -1,6 +1,6 @@
 ---
 
 ## Welcome 
-### I am the Aloe vera of the iDiv student space
+### Learn more about the Aloe vera of the iDiv student space.
 
 ---
